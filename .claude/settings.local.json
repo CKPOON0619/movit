@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "mcp__claude_ai_Context7__resolve-library-id",
+      "WebFetch(domain:wxt.dev)",
+      "WebFetch(domain:playwright.dev)",
+      "WebFetch(domain:github.com)",
+      "Bash(which pnpm:*)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npm install -g pnpm 2>&1 | tail -3)",
+      "Bash(which yarn:*)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && rm -rf src/ manifest.json vite.config.ts tsconfig.json package.json node_modules/ assets/)",
+      "Read(//c/Users/cheukk/Documents/**)",
+      "Bash(npx --yes wxt@latest init movit-tmp --template svelte)",
+      "Bash(rm -rf \"C:/Users/cheukk/AppData/Local/npm-cache/_npx\" && cd \"C:/Users/cheukk/Documents\" && npx --yes wxt@latest init movit-tmp --template svelte 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && yarn install 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && yarn install --ignore-engines 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit/public/icons\" && mv icon16.png movit-logo-16x16.png && mv icon48.png movit-logo-48x48.png && mv icon128.png movit-logo-128x128.png)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx tsc --noEmit 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && node -e \"const p=require\\('./node_modules/vitest/package.json'\\);console.log\\('vite:', p.peerDependencies?.vite\\)\")",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx vitest run 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx wxt build 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && yarn add -D svelte-check 2>&1 | tail -5)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && yarn add -D svelte-check --ignore-engines 2>&1 | tail -3)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx svelte-check --tsconfig ./tsconfig.json 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && node -e \"const p=require\\('./node_modules/svelte-check/package.json'\\);console.log\\('version:', p.version\\);console.log\\('svelte peer:', p.peerDependencies?.svelte\\)\")",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && node -e \"const p=require\\('./node_modules/svelte/package.json'\\);console.log\\('svelte version:', p.version\\)\")",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx svelte-check --help 2>&1 | head -30)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && npx svelte-check --tsconfig ./.wxt/tsconfig.json 2>&1)",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && node -e \"const p=require\\('./node_modules/svelte/package.json'\\);console.log\\('types:', p.types\\);console.log\\('svelte:', p.svelte\\);console.log\\('exports types:', JSON.stringify\\(p.exports?.['.']?.types, null, 2\\)\\)\")",
+      "Bash(cd \"C:/Users/cheukk/Documents/movit\" && gh auth status 2>&1)"
+    ]
+  }
+}
